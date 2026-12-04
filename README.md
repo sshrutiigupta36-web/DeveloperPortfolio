@@ -2,7 +2,7 @@
 
 ### Hi there, I'm Shruti Gupta 👋
 
-Welcome to my official **Beginner Developer Ecosystem Portfolio** repository! This space serves as the central hub for my academic coursework, technical lab assignments, and development projects as part of my **BCA (Honors with Research in AI & Data Science)** degree at **K.R. Mangalam University** (Batch 2026–2030, Roll No: `2601201028`).
+Welcome to my official **Beginner Developer Ecosystem Portfolio** repository!  This space serves as the central hub for my academic coursework, technical lab assignments, and development projects as part of my **BCA (Honors with Research in AI & Data Science)** degree at **K.R. Mangalam University** (Batch 2026–2030, Roll No: `2601201028`).
 
 ---
 
